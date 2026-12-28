@@ -6,7 +6,7 @@
     {
       "name": "flashvmm",
       "source": "./claude-plugin",
-      "description": "A sandbox for Claude Code: its shell commands run in a VM that sees only your project, with undo and forks. Free for individual use. Needs FlashVMM installed (https://flashvmm.com)."
+      "description": "Give Claude Code its own Linux VM. It runs commands without asking, tries several fixes at once, and you can undo any step. Your keys stay out of reach. Free for individuals. Needs FlashVMM."
     }
   ]
 }
