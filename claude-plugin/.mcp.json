@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "flashvmm-sandbox": { "command": "flash", "args": ["agents", "mcp"] }
+  }
+}

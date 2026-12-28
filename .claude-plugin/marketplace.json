@@ -1,0 +1,12 @@
+{
+  "name": "flashvmm",
+  "owner": { "name": "FlashVMM" },
+  "metadata": { "description": "FlashVMM for Claude Code" },
+  "plugins": [
+    {
+      "name": "flashvmm",
+      "source": "./claude-plugin",
+      "description": "A sandbox for Claude Code: its shell commands run in a VM that sees only your project, with undo and forks. Free for individual use. Needs FlashVMM installed (https://flashvmm.com)."
+    }
+  ]
+}

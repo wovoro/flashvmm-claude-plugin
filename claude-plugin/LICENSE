@@ -1,0 +1,188 @@
+FlashVMM License
+
+Effective 21 December 2026.
+
+Copyright (c) 2026 Wovoro LLC. All rights reserved.
+
+1. Agreement
+
+This FlashVMM License (the "License") is a binding legal agreement between you and Wovoro LLC, a
+limited liability company organized under the laws of the State of New Mexico, United States
+("Wovoro", "we", "us" or "our"). It governs your installation and use of the Software. By
+downloading, copying, installing, running or otherwise using any part of the Software, you agree to
+this License and to the Terms of Service at https://flashvmm.com/legal/terms, which are incorporated
+into this License by reference. If you do not agree, you must not download, install or use the
+Software, and you must delete every copy you have.
+
+If you accept this License on behalf of a company, organization or other legal entity, you represent
+and warrant that you have the authority to bind that entity, and "you" refers to that entity as well
+as to you personally.
+
+2. Definitions
+
+- "Software" means FlashVMM in object code form, including the flash command-line tool, the
+  flashvm virtual machine monitor, flash-mcp, the FlashVMM daemons, installers, guest kernels,
+  guest images and bundles, scripts and documentation, and every update, upgrade, patch and new
+  version we make available.
+- "Organization" means any company, business (including a business of one person), partnership,
+  government body, school, non-profit or other entity, and anyone acting for one.
+- "Hosted Service" means making the Software, or the ability to create, run or manage its virtual
+  machines, available to anyone other than yourself, whether for a fee or not, including as a
+  hosted, managed, cloud or platform service.
+- "Commercial License" means a separate written agreement signed by Wovoro LLC that grants rights
+  in the Software beyond this License.
+
+3. Free individual use
+
+Subject to your continuing compliance with this License and the Terms of Service, Wovoro LLC grants
+you, an individual person, a free, limited, personal, non-exclusive, non-transferable, non-
+sublicensable, revocable license to install and run the Software in object code form on computers
+you own or control, only for: (a) personal projects; (b) learning, teaching and research; (c)
+developing open-source software; and (d) evaluating the Software.
+
+4. Uses that require a commercial license
+
+You need a Commercial License from Wovoro LLC before you:
+
+- Use the Software in or for an Organization.
+- Use the Software in an Organization where more than one person uses it.
+- Include the Software in, or run it as part of, any product or service that is sold, licensed or
+  provided to others, whether or not for a fee.
+- Offer a Hosted Service.
+This applies equally to use by an automated system or AI agent acting for a person or an
+Organization: the use is the use of that person or Organization. To request a Commercial License,
+use the feedback form at https://flashvmm.com/feedback. Until a Commercial License is signed by
+Wovoro LLC, none of these uses is permitted.
+
+5. Restrictions
+
+Except as this License expressly allows, or as Wovoro LLC allows in a signed writing, you must not,
+and must not allow anyone else or any AI agent to:
+
+- Sell, rent, lease, lend, sublicense, distribute, publish, transfer or make the Software or any
+  part of it available to anyone else.
+- Copy, modify, translate, adapt or create derivative works of the Software, distribute modified
+  versions, or present a modified version as an official release.
+- Reverse engineer the Software in any way, including decompiling, disassembling, decrypting,
+  tracing or analyzing its code, protocols, file formats, guest images or behavior to learn how it
+  works, except only where applicable law expressly permits it despite this prohibition.
+- Use the Software, or anything learned from it, to build a competing product or service.
+- Remove or alter this License, any copyright notice, or any license notice the Software shows.
+- Remove, disable, bypass or tamper with any signature check, update check, license check or other
+  protection measure in the Software.
+- Use the Software in breach of the acceptable-use and high-risk-use rules in the Terms of
+  Service, or of any law.
+
+6. Ownership
+
+The Software is licensed, not sold. Wovoro LLC and its licensors own and keep all right, title and
+interest in and to the Software, including every copy, modification and derivative work, and every
+patent, copyright, trademark, trade secret and other intellectual property right in it. All rights
+not expressly granted in this License are reserved. No right is granted by implication, estoppel or
+otherwise.
+
+7. Open-source components
+
+The Software includes open-source components. Each is licensed to you under its own terms, which
+ship with the Software, and nothing in this License limits your rights under them. Where an open-
+source license requires us to offer source code for a component, we will provide it as that license
+requires on request through the feedback form.
+
+8. Updates
+
+When updates are turned on, the Software may download and install them. Each update is governed by
+this License, as in effect when the update is released, unless it comes with different terms. We
+have no obligation to provide updates, support, maintenance or any particular feature or platform,
+and we may stop providing them at any time.
+
+9. Your responsibilities and risk
+
+You are solely responsible for the hosts you run the Software on, for what you and any AI agent run
+in its virtual machines, for the egress policies, secrets and access you configure, for your
+backups, and for every result of installing and using the Software. You use the Software entirely at
+your own risk.
+
+10. Feedback
+
+Any suggestions, ideas or bug reports you give us about the Software may be used by Wovoro LLC for
+any purpose, without obligation or compensation to you, under the feedback license in the Terms of
+Service.
+
+11. Audit
+
+If we reasonably believe the Software is being used in breach of this License, you will, on our
+written request, certify in writing within 30 days how, by whom and on which computers you use the
+Software, and whether that use complies with this License. If it does not, you will stop the non-
+compliant use at once or obtain a Commercial License.
+
+12. Term and termination
+
+This License lasts until it ends. It ends automatically, without notice, if you breach any of its
+terms or the Terms of Service. Wovoro LLC may also end it, or end it for any release, at any time by
+notice, including by posting on https://flashvmm.com. When it ends, you must stop using the Software
+and delete every copy in your possession or control. Sections 5, 6 and 9 through 17, and every other
+provision that by its nature should survive, survive termination.
+
+13. Disclaimer of warranties
+
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTIES OF ANY
+KIND. TO THE FULLEST EXTENT PERMITTED BY LAW, WOVORO LLC DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED,
+STATUTORY OR OTHERWISE, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+TITLE, NON-INFRINGEMENT, ACCURACY AND QUIET ENJOYMENT, AND ANY WARRANTY THAT THE SOFTWARE WILL BE
+SECURE, ERROR-FREE OR UNINTERRUPTED, WILL WORK ON ANY COMPUTER, WILL CONTAIN UNTRUSTED CODE OR
+ISOLATE VIRTUAL MACHINES AGAINST ANY PARTICULAR THREAT, OR WILL NOT CAUSE LOSS OF DATA OR DISCLOSURE
+OF SECRETS.
+
+14. Limitation of liability
+
+TO THE FULLEST EXTENT PERMITTED BY LAW, WOVORO LLC AND ITS MEMBERS, MANAGERS, OFFICERS, EMPLOYEES,
+CONTRACTORS, AGENTS AND LICENSORS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF PROFITS, REVENUE, BUSINESS,
+GOODWILL, DATA, CREDENTIALS OR SECRETS, DOWNTIME, CHARGES INCURRED WITH THIRD PARTIES, DAMAGE TO ANY
+COMPUTER, OR COST OF SUBSTITUTE GOODS OR SERVICES, ARISING OUT OF OR RELATING TO THE SOFTWARE, ANY
+AI AGENT'S USE OF IT OR THIS LICENSE, ON ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY
+OF SUCH DAMAGES. THEIR TOTAL LIABILITY FOR ALL CLAIMS TOGETHER WILL NOT EXCEED THE GREATER OF THE
+AMOUNT YOU PAID WOVORO LLC FOR THE SOFTWARE IN THE TWELVE MONTHS BEFORE THE FIRST CLAIM AROSE, AND
+ONE HUNDRED US DOLLARS (US$100).
+
+15. Indemnification
+
+You will defend, indemnify and hold harmless Wovoro LLC and its members, managers, officers,
+employees, contractors, agents and licensors from every claim, loss, liability, damage, fine, cost
+and expense (including reasonable attorneys' fees) arising out of or relating to your use of the
+Software, any AI agent's use of it for you, your breach of this License, any computer on which you
+run the Software, or any code, data or workload you run with it, as set out more fully in the Terms
+of Service.
+
+16. Export, government use and enforcement
+
+You will comply with all United States and other export control and sanctions laws that apply to the
+Software, as set out in the Terms of Service. If you are a government entity, the Software is
+"commercial computer software" and its documentation is "commercial computer software
+documentation", provided with only the rights granted in this License. Because a breach of this
+License would cause Wovoro LLC irreparable harm, Wovoro LLC may seek injunctive or other equitable
+relief in any court of competent jurisdiction, in addition to any other remedy, without posting a
+bond.
+
+17. Governing law, disputes and general terms
+
+This License is governed by the laws of the State of New Mexico, United States, without regard to
+its conflict-of-laws rules. Disputes are resolved under the binding individual arbitration, class-
+action waiver and jury waiver in the Terms of Service. If any provision of this License is
+unenforceable, it is enforced to the maximum extent permitted and the rest stays in effect. Our
+failure to enforce any right is not a waiver. You may not assign or transfer this License; we may
+assign it freely. This License, the Terms of Service, the Privacy Policy and any Commercial License
+are the entire agreement between you and us about the Software. A Commercial License controls over
+this License where they conflict.
+
+18. Changes to this license
+
+We may change this License at any time. Changes take effect when we post them at
+https://flashvmm.com/legal/license with a new effective date, and apply to every release made
+available after that date and to your continued use of the Software. If you do not accept a change,
+you must stop using the Software.
+
+19. Contact
+
+Wovoro LLC, New Mexico, United States. Questions about this License or a Commercial License: use the
+feedback form at https://flashvmm.com/feedback.
